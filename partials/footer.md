@@ -1,1 +1,1 @@
-Made with [Slamhaus](https://www.slamhaus.com).
+Made with [Slamhaus](https://bitboyb.github.io/Slamhaus/).

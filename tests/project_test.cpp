@@ -51,6 +51,9 @@ TEST_CASE("blank project is compiled in and minimal") {
   REQUIRE(files.size() == 5);
   REQUIRE(files[0].first == "slamhaus.yaml");
   REQUIRE(files[1].first == "pages/index.slam");
+  REQUIRE(files[2].first == "partials/footer.md");
+  REQUIRE(files[2].second ==
+          "Made with [Slamhaus](https://bitboyb.github.io/Slamhaus/).\n");
   for (const auto &[path, content] : files) {
     REQUIRE(path.string().find("demo") == std::string::npos);
     REQUIRE(content.find("@wasm") == std::string::npos);

@@ -1,7 +1,7 @@
 # Slamhaus
 
 <div align="center">
-  <a href="https://www.slamhaus.com">
+  <a href="https://bitboyb.github.io/Slamhaus/">
     <img src="media/slamhaus-logo.png" width="256" height="256" alt="Slamhaus Logo"/>
   </a>
 </div>
