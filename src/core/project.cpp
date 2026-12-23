@@ -640,7 +640,8 @@ auto BlankProjectFiles() -> std::vector<std::pair<std::filesystem::path, std::st
       {"slamhaus.yaml", "slamhaus:\n  version: " + std::string(SLAMHAUS_VERSION) +
                            "\nsite:\n  name: My Site\nlayout:\n  footer: footer\n"},
       {"pages/index.slam", "# My Site\n"},
-      {"partials/footer.md", "Made with [Slamhaus](https://www.slamhaus.com).\n"},
+      {"partials/footer.md",
+       "Made with [Slamhaus](https://bitboyb.github.io/Slamhaus/).\n"},
       {"AGENTS.md",
        "# Slamhaus site\n\nPages are GFM `.md` or enhanced `.slam` files. "
        "Use C++-style `slam-ui` and `cpp wasm` fences for interaction; do not write "

@@ -45,7 +45,7 @@ static subdirectory. It is applied to routes, canonical URLs, stylesheets,
 manifests, runtime files, JavaScript modules, feeds, and sitemaps.
 
 Layout names resolve to `.md` or `.slam` files under `partials/`. The generated
-default project includes a footer linking to [slamhaus.com](https://www.slamhaus.com).
+default project includes a footer linking to [Slamhaus](https://bitboyb.github.io/Slamhaus/).
 Custom styles must exist under `assets/`, and `theme.builtin` currently accepts `default`.
 Optional `.slamhausignore` files at the project root exclude asset files from
 the generated site. Patterns support `*` and `?`, and can match either the
